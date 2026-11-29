@@ -317,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/BhavanaNK04/LeetCode/tree/master/2076-process-restricted-friend-requests) |
 | [3310-remove-methods-from-project](https://github.com/BhavanaNK04/LeetCode/tree/master/3310-remove-methods-from-project) |
 ## Sliding Window
 |  |
@@ -370,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/BhavanaNK04/LeetCode/tree/master/0128-longest-consecutive-sequence) |
+| [2076-process-restricted-friend-requests](https://github.com/BhavanaNK04/LeetCode/tree/master/2076-process-restricted-friend-requests) |
 ## Tree
 |  |
 | ------- |
